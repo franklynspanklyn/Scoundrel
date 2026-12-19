@@ -1,0 +1,25 @@
+{
+  "name": "Scoundrel \u2014 32-Bit Dungeon",
+  "short_name": "Scoundrel",
+  "description": "32-Bit roguelike dungeon-crawler card game with interactive tutorial.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0a10",
+  "theme_color": "#0b0a10",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
